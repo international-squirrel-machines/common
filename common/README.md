@@ -1,9 +1,3 @@
-# Common Assets
+# Common ISM libraries
 
-Shared resources for all ISM devices:
-
-- `footprints/` — custom KiCad footprints
-- `libraries/` — shared symbol libraries
-- `branding/` — logos, silkscreen legends, badges
-
-Add files here only when they are used by more than one device.
+The shared KiCad symbol and footprint libraries are in [kicad/](kicad/README.md). Hardware integration uses the original source tree’s `common/kicad/` layout.
