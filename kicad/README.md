@@ -7,7 +7,7 @@ one device.
 
 - `ISM.kicad_sym` — project symbols (simplified RP2040 for keyboards/mice, MX
   switch, ISM optical mouse sensor, …)
-- `ISM.pretty/` — footprints (`SW_MX_*`, diode helpers, `ISM_OpticalSensor_8pad`, …)
+- `ISM.pretty/` — footprints (`SW_MX_*`, diode helpers, `ISM_OpticalSensor_8pad`, military/vehicle study modules such as `RADIO_Module` / `QFN-56-1EP_7x7mm_P0.4mm`, …)
 
 ## Stock KiCad libraries
 
