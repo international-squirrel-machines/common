@@ -1,6 +1,6 @@
-# ISM common
+# ISM KiCad library
 
-The shared ISM symbol library and footprint library live under [common/kicad](common/kicad/README.md). The source hardware projects still consume their repository-local `common/kicad` paths and external stock KiCad 8 libraries. This repository checks the exported assets offline. Board-level ERC and DRC stay in the hardware repository.
+Shared ISM symbol and footprint libraries live under [kicad/](kicad/README.md). Device repos consume this library via a pinned checkout symlinked as `common/` (see `case` and `cpu`), so paths resolve as `common/kicad/…`. This repository checks the exported assets offline. Board-level ERC and DRC stay in the hardware repositories.
 
 Imported from the pinned hardware repository. Historical commits retain source IDs in `Source-commit` trailers.
 

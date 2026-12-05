@@ -2,7 +2,7 @@
 from pathlib import Path
 import re
 
-LIB = Path("common/kicad")
+LIB = Path("kicad")
 TOKEN = re.compile(r'"(?:[^"\\]|\\.)*"|[()]|[^\s()"]+|\S')
 
 
